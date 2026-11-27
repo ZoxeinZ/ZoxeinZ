@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 84" width="900" height="84" role="img" aria-label="ZoxeinZ Footer">
+  <defs>
+    <linearGradient id="footerBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#070B14"/>
+    </linearGradient>
+    <linearGradient id="waveStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#8B5CF6" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.5"/>
+    </linearGradient>
+    <clipPath id="footerClip">
+      <rect x="1" y="1" width="898" height="82" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#footerClip)">
+    <rect x="0" y="0" width="900" height="84" fill="url(#footerBg)"/>
+    <path d="M 0 18 Q 225 4 450 18 T 900 18" fill="none" stroke="url(#waveStroke)" stroke-width="1.5"/>
+  </g>
+
+  <rect x="1" y="1" width="898" height="82" rx="16" fill="none" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="450" y="51" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5">// ZoxeinZ — Built from real needs · Shared when useful</text>
+</svg>
